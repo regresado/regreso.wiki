@@ -10,19 +10,19 @@ Regreso is inspired by many projects that came before it. It has taken some of t
 | Tagging            |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
 | Basic Searching<sup>2</sup> | ✅ | ✅ |  ✅   |   ✅   |   ✅   |         |   ✅   |
 | Browser Extensions |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |         |   ✅   |
-| Mobile Apps        |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |         |   ✅   |
+| Mobile Apps        |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
 | Content Search<sup>3</sup> | 🗺️ | ✅ |   ⭐   |   ✅   |        |         |   ✅   |
 | Social Import/Sync |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   | 
 | RSS Compatibility  |   🗺️   |  out    |   ❌  |   in    |  out    |   in   |   in    |
-| Data Export        |   🗺️   |   ✅   |   ✅   |   ❌   |   ✅   |         |   ✅   |
-| Archive Websites   |   🗺️   |   ✅   |   ⭐   |        |   ❌   |         |   ✅   |
+| Data Export        |   🗺️   |   ✅   |   ✅   |   ❌   |   ✅   |   ✅   |   ✅   |
+| Archive Websites   |   🗺️   |   ✅   |   ⭐   |        |   ❌   |   ✅   |   ✅   |
 | Reminders          |   🗺️   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |
-| Collaboration      |   🗺️   |   ❌   |   ❌   |   ❌   |   ✅   |         |   ✅   |
+| Collaboration      |   🗺️   |   ❌   |   ❌   |   ❌   |   ✅   |   ❌   |   ✅   |
 | Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ❌   |   ❌   |
-| Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |        |         |   ❌   |
-| Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |         |   ✅   |
-| Localization       |   🗺️   |   ❌   |   ✅   |   ✅   |   ✅   |         |   ✅   |
-| Public API         |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |         |   ✅   |
+| Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |        |   ✅   |   ❌   |
+| Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   |   ✅   |
+| Localization       |   🗺️   |   ❌   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
+| Public API         |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
 
 #### Footnotes
 - [1]: free with subscription for advanced features

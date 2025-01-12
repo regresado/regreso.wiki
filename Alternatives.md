@@ -2,25 +2,26 @@ Regreso is inspired by many projects that came before it. It has taken some of t
 
 #### Comparison Table
 
-| Feature            | Regreso | [Notado](https://notado.app) | [Pocket](https://getpocket.com/) | [Hoarder](https://hoarder.app) |
-| ------------------ | ------- | ------ | ------ | ------- |
-| Open source        |   ✅   |   ❌   |   ❌   |   ✅   |
-| Free pricing       |   ✅   | ❌ | ⭐<sup>1</sup> | ❌ |
-| Lists              |   ✅   |   ✅   |   ✅   |   ✅   |
-| Tagging            |   ✅   |   ✅   |   ✅   |   ✅   |
-| Basic Searching<sup>2</sup> | ✅ | ✅ |  ✅   |   ✅   |
-| Browser Extensions |   🗺️   |   ✅   |   ✅   |   ✅   |
-| Mobile Apps        |   🗺️   |   ✅   |   ✅   |   ✅   |
+| Feature            | Regreso | [Notado](https://notado.app) | [Pocket](https://getpocket.com/) | [Hoarder](https://hoarder.app) | [Wallabag](https://www.wallabag.it) | [Readwise ](https://readwise.io/read) | [Linkwarden](https://linkwarden.app) | [Memos](https://www.usememos.com/) | [My Mind](https://mymind.com/) | [Raindrop](https://raindrop.io/) |
+| ------------------ | ------- | ------ | ------ | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| Open source        |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   |   ✅   |
+| Free pricing       |   ✅   | ❌ | ⭐<sup>1</sup> | ❌ |   ❌   |   ❌   |   ❌   |
+| Lists              |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
+| Tagging            |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
+| Basic Searching<sup>2</sup> | ✅ | ✅ |  ✅   |   ✅   |   ✅   |      |   ✅   |
+| Browser Extensions |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |      |   ✅   |
+| Mobile Apps        |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |       |    ✅   |
 | Content Search<sup>3</sup> | 🗺️ | ✅ |   ⭐   |   ✅   |
-| Social Import/Sync |   🗺️   |   ✅   |   ❌   |   ❌   |
-| RSS Compatibility  |   🗺️   |  out    |   ❌    |   in   |
-| Data Export        |   🗺️   |   ✅   |   ✅   |   ❌   |
+| Social Import/Sync |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |
+| RSS Compatibility  |   🗺️   |  out    |   ❌    |   in  |  out    |
+| Data Export        |   🗺️   |   ✅   |   ✅   |   ❌   |   ✅   |
 | Reminders          |   🗺️   |   ❌   |   ❌   |   ❌   |
-| Collaboration      |   🗺️   |   ❌   |   ❌   |   ❌   |
-| Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |
+| Collaboration      |   🗺️   |   ❌   |   ❌   |   ❌   |   ✅   |
+| Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |
 | Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |
-| Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |
-| Public API         |   🗺️   |   ✅   |   ✅   |   ✅   |
+| Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |
+| Localization       |   🗺️   |   ❌   |   ✅   |   ✅   |   ✅   |
+| Public API         |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |
 
 #### Footnotes
 - [1]: free with subscription for advanced features

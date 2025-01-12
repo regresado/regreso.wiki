@@ -2,24 +2,27 @@ Regreso is inspired by many projects that came before it. It has taken some of t
 
 #### Comparison Table
 
-| Feature            | Regreso | Notado | Pocket | Hoarder |
+| Feature            | Regreso | [Notado](https://notado.app) | [Pocket](https://getpocket.com/) | [Hoarder](https://hoarder.app) |
 | ------------------ | ------- | ------ | ------ | ------- |
 | Open source        |   ✅   |   ❌   |   ❌   |   ✅   |
-| Free pricing       |   ✅   |   ❌   |   ❌   |   ❌   |
-| Basic Searching<sup>1</sup> | ✅ | ✅ |  ❌   |   ✅   |
-| Browser Extensions |   🗺️   |   ✅   |   ❌   |   ✅   |
-| Mobile Apps        |   🗺️   |   ✅   |   ❌   |   ✅   |
-| Content Search<sup>2</sup> | 🗺️ | ✅ |   ❌   |   ✅   |
+| Free pricing       |   ✅   | ❌ | ⭐<sup>1</sup> | ❌ |
+| Lists              |   ✅   |   ✅   |   ✅   |   ✅   |
+| Tagging            |   ✅   |   ✅   |   ✅   |   ✅   |
+| Basic Searching<sup>2</sup> | ✅ | ✅ |  ✅   |   ✅   |
+| Browser Extensions |   🗺️   |   ✅   |   ✅   |   ✅   |
+| Mobile Apps        |   🗺️   |   ✅   |   ✅   |   ✅   |
+| Content Search<sup>3</sup> | 🗺️ | ✅ |   ⭐   |   ✅   |
 | Social Import/Sync |   🗺️   |   ✅   |   ❌   |   ❌   |
-| RSS Compatibility  |   🗺️   |  out   |   in    |   in   |
-| Data Export        |   🗺️   |   ✅   |   ❌   |   ❌   |
+| RSS Compatibility  |   🗺️   |  out    |   ❌    |   in   |
+| Data Export        |   🗺️   |   ✅   |   ✅   |   ❌   |
 | Reminders          |   🗺️   |   ❌   |   ❌   |   ❌   |
 | Collaboration      |   🗺️   |   ❌   |   ❌   |   ❌   |
 | Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |
-| Local/Offline Use  |   🗺️   |   ❌   |   ❌   |   ❌   |
+| Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |
 | Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |
-| Public API         |   🗺️   |   ✅   |   ❌   |   ✅   |
+| Public API         |   🗺️   |   ✅   |   ✅   |   ✅   |
 
 #### Footnotes
-- [1]: searching headlines/descriptions/tags
-- [2]: searching full article content
+- [1]: free with subscription for advanced features
+- [2]: searching headlines/descriptions/tags
+- [3]: searching full article content

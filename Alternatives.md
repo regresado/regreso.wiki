@@ -12,14 +12,14 @@ Regreso is inspired by many projects that came before it. It has taken some of t
 | Browser Extensions |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |         |   ✅   |
 | Mobile Apps        |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |         |   ✅   |
 | Content Search<sup>3</sup> | 🗺️ | ✅ |   ⭐   |   ✅   |        |         |   ✅   |
-| Social Import/Sync |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |
-| RSS Compatibility  |   🗺️   |  out    |   ❌  |   in    |  out    |   in   |
+| Social Import/Sync |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   | 
+| RSS Compatibility  |   🗺️   |  out    |   ❌  |   in    |  out    |   in   |   in    |
 | Data Export        |   🗺️   |   ✅   |   ✅   |   ❌   |   ✅   |         |   ✅   |
 | Archive Websites   |   🗺️   |   ✅   |   ⭐   |        |   ❌   |         |   ✅   |
-| Reminders          |   🗺️   |   ❌   |   ❌   |   ❌   |
+| Reminders          |   🗺️   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |
 | Collaboration      |   🗺️   |   ❌   |   ❌   |   ❌   |   ✅   |         |   ✅   |
-| Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |
-| Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |
+| Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ❌   |   ❌   |
+| Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |        |         |   ❌   |
 | Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |         |   ✅   |
 | Localization       |   🗺️   |   ❌   |   ✅   |   ✅   |   ✅   |         |   ✅   |
 | Public API         |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |         |   ✅   |

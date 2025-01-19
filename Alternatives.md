@@ -2,6 +2,8 @@ Regreso is inspired by many projects that came before it. It has taken some of t
 
 #### Comparison Table
 
+✅ = has feature, ❌ doesn't have, ⭐ = requires upgrade/payment, 🗺️ = planned for regreso
+
 | Feature            | Regreso | [Notado](https://notado.app) | [Pocket](https://getpocket.com/) | [Hoarder](https://hoarder.app) | [Wallabag](https://www.wallabag.it) | [Readwise ](https://readwise.io/read) | [Linkwarden](https://linkwarden.app) | [Memos](https://www.usememos.com/) | [My Mind](https://mymind.com/) | [Raindrop](https://raindrop.io/) |
 | ------------------ | ------- | ------ | ------ | ------- | ------- | ------- | ------ | ------- | ------- | ------- |
 | Open source        |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |    ❌   |   ✅   |   ✅   |   ❌   |   ❌   |

@@ -1,6 +1,6 @@
 Regreso is inspired by many projects that came before it. It has taken some of the best attributes of each:
 
-#### Comparison Table
+## Comparison Table
 
 ✅ = has feature, ❌ doesn't have, ⭐ = requires upgrade/payment, 🗺️ = planned for regreso, 🛠 = in progress for regreso
 
@@ -26,7 +26,7 @@ Regreso is inspired by many projects that came before it. It has taken some of t
 | Localization       |   🛠    |   ❌   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
 | Public API         |   ✅  |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
 
-#### Footnotes
+## Footnotes
 - [1]: free with subscription for advanced features
 - [2]: searching headlines/descriptions/tags
 - [3]: searching full article content

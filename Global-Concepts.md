@@ -43,7 +43,7 @@ Destinations must have one of the following types: `note`, `location` or `file` 
 > Workspaces are implemented in the [Postgres](https://www.postgresql.org/) database, but not yet through the frontend or [tRPC](app-structure#trpc) router.
 
 Workspaces may be associated with a user and have the following properties:
-- `id`: An integer primary key generated sequentially (`workspaceId` in foreign keys)
+- `id`: An integer primary key generated sequentially (`workspace_id` in foreign keys)
 - `name`: Name of the list
 - `description`: A description of the list
 - `emoji`: An emoji to represent the list

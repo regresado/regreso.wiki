@@ -2,7 +2,7 @@ Regreso is inspired by many projects that came before it. It has taken some of t
 
 #### Comparison Table
 
-✅ = has feature, ❌ doesn't have, ⭐ = requires upgrade/payment, 🗺️ = planned for regreso
+✅ = has feature, ❌ doesn't have, ⭐ = requires upgrade/payment, 🗺️ = planned for regreso, 🛠 = in progress for regreso
 
 | Feature            | Regreso | [Notado](https://notado.app) | [Pocket](https://getpocket.com/) | [Hoarder](https://hoarder.app) | [Wallabag](https://www.wallabag.it) | [Readwise ](https://readwise.io/read) | [Linkwarden](https://linkwarden.app) | [Memos](https://www.usememos.com/) | [My Mind](https://mymind.com/) | [Raindrop](https://raindrop.io/) |
 | ------------------ | ------- | ------ | ------ | ------- | ------- | ------- | ------ | ------- | ------- | ------- |
@@ -11,7 +11,7 @@ Regreso is inspired by many projects that came before it. It has taken some of t
 | Lists              |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
 | Tagging            |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
 | Basic Searching<sup>2</sup> | ✅ | ✅ |  ✅   |   ✅   |   ✅   |         |   ✅   |
-| Browser Extensions |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |         |   ✅   |
+| Browser Extensions |   🛠   |   ✅   |   ✅   |   ✅   |   ✅   |         |   ✅   |
 | Mobile Apps        |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
 | Content Search<sup>3</sup> | 🗺️ | ✅ |   ⭐   |   ✅   |        |         |   ✅   |
 | Social Import/Sync |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   | 
@@ -23,8 +23,8 @@ Regreso is inspired by many projects that came before it. It has taken some of t
 | Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ❌   |   ❌   |
 | Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |        |   ✅   |   ❌   |
 | Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   |   ✅   |
-| Localization       |   🗺️   |   ❌   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
-| Public API         |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
+| Localization       |   🛠    |   ❌   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
+| Public API         |   ✅  |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
 
 #### Footnotes
 - [1]: free with subscription for advanced features

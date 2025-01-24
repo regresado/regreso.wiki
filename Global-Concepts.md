@@ -1,3 +1,5 @@
+This page is dedicated to documenting the various concepts which exist in Regreso.
+
 > This page is still incomplete and considered a stub.
 
 ## User

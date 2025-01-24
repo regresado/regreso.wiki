@@ -1,6 +1,9 @@
-Regreso is inspired by many projects that came before it. It has taken some of the best attributes of each:
+Regreso is inspired by many projects that came before it. This page is a comparison with some other services.
 
-# Comparison Table
+> [!WARNING]
+> This page is still incomplete and considered a stub.
+
+## Comparison Table
 
 ✅ = has feature, ❌ doesn't have, ⭐ = requires upgrade/payment, 🗺️ = planned for regreso, 🛠 = in progress for regreso
 

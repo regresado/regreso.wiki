@@ -4,7 +4,7 @@ This page is dedicated to documenting the various concepts which are used by Reg
 
 ## User
 
-A user is managed using Lucia Auth principles and is stored in the regreso_user Postgres table. Additionally, users have mandatory properties such as username, display name, avatar url, and bio. Authentication properties include (optional unless specified otherwise):
+A user is managed using Lucia Auth principles and is stored in the regreso_user table. Additionally, users have mandatory properties such as username, display name, avatar url, and bio. Authentication properties include (optional unless specified otherwise):
 - User ID (sequential integer)
 - Email (required)
 - Email verification status (required)

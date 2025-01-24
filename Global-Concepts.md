@@ -1,4 +1,4 @@
-This page is dedicated to documenting the various concepts which exist in Regreso.
+This page is dedicated to documenting the various concepts which are used by Regreso.
 
 > This page is still incomplete and considered a stub.
 

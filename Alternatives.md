@@ -18,11 +18,11 @@ Regreso is inspired by many projects that came before it. This page is a compari
 | Mobile Apps        |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
 | Content Search<sup>3</sup> | 🗺️ | ✅ |   ⭐   |   ✅   |        |         |   ✅   |
 | Social Import/Sync |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   | 
-| RSS Compatibility  |   🗺️   |  out    |   ❌  |   in    |  out    |   in   |   in    |
+| RSS Compatibility  |  🛠out |  out    |   ❌  |   in    |  out    |   in   |   in    |
 | Data Export        |   🗺️   |   ✅   |   ✅   |   ❌   |   ✅   |   ✅   |   ✅   |
 | Archive Websites   |   🗺️   |   ✅   |   ⭐   |        |   ❌   |   ✅   |   ✅   |
 | Reminders          |   🗺️   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |
-| Collaboration      |   🗺️   |   ❌   |   ❌   |   ❌   |   ✅   |   ❌   |   ✅   |
+| Collaboration      |   🛠   |   ❌   |   ❌   |   ❌   |   ✅   |   ❌   |   ✅   |
 | Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ❌   |   ❌   |
 | Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |        |   ✅   |   ❌   |
 | Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   |   ✅   |

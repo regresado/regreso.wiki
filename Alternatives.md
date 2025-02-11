@@ -13,18 +13,18 @@ Regreso is inspired by many projects that came before it. This page is a compari
 | Free pricing       |   ✅   | ❌ | ⭐<sup>1</sup> | ❌ |   ❌   |    ❌   |   ❌   |
 | Lists              |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
 | Tagging            |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
-| Basic Searching<sup>2</sup> | ✅ | ✅ |  ✅   |   ✅   |   ✅   |         |   ✅   |
-| Browser Extensions |   🛠   |   ✅   |   ✅   |   ✅   |   ✅   |         |   ✅   |
+| Basic Searching<sup>2</sup> | ✅ | ✅ |  ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
+| Browser Extensions |   🛠   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅    |   ✅   |
 | Mobile Apps        |   🗺️   |   ✅   |   ✅   |   ✅   |   ✅   |    ✅   |   ✅   |
-| Content Search<sup>3</sup> | 🗺️ | ✅ |   ⭐   |   ✅   |        |         |   ✅   |
+| Content Search<sup>3</sup> | 🗺️ | ✅ |   ⭐   |   ✅   |   ✅   |    ✅   |   ✅   |
 | Social Import/Sync |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   | 
 | RSS Compatibility  |  🛠out |  out    |   ❌  |   in    |  out    |   in   |   in    |
 | Data Export        |   🗺️   |   ✅   |   ✅   |   ❌   |   ✅   |   ✅   |   ✅   |
-| Archive Websites   |   🗺️   |   ✅   |   ⭐   |        |   ❌   |   ✅   |   ✅   |
+| Archive Websites   |   🗺️   |   ✅   |   ⭐   |   ✅   |   ❌   |   ✅   |   ✅   |
 | Reminders          |   🗺️   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |
 | Collaboration      |   🛠   |   ❌   |   ❌   |   ❌   |   ✅   |   ❌   |   ✅   |
 | Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ❌   |   ❌   |
-| Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |        |   ✅   |   ❌   |
+| Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌   |   ✅   |   ✅   |   ❌   |
 | Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   |   ✅   |
 | Localization       |   🛠    |   ❌   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |
 | Public API         |   ✅  |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |

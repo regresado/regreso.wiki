@@ -23,7 +23,7 @@ Regreso is inspired by many projects that came before it. This page is a compari
 | Archive Websites   |   🗺️   |   ✅   |   ⭐   |   ✅   |   ❌   |   ✅   |   ✅   |
 | Reminders          |   🗺️   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |   ❌   |
 | Collaboration      |   🛠   |   ❌   |   ❌   |   ❌   |   ✅   |   ❌   |   ✅   |
-| Publishing         |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ❌   |   ❌   |
+| Publishing/Access  |   🗺️   |   ✅   |   ❌   |   ❌   |   ✅   |   ❌   |   ❌   |
 | Local/Offline Use  |   🗺️   |   ❌   |   ✅   |   ❌  |   ✅   |   ✅   |   ❌   |
 | Self-Hostablity    |   ✅   |   ❌   |   ❌   |   ✅   |   ✅   |   ❌   |   ✅   |
 | Localization       |   🛠    |   ❌   |   ✅   |   ✅   |   ✅   |   ✅   |   ✅   |

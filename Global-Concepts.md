@@ -60,3 +60,8 @@ Tags have the following properties which are optional unless specified otherwise
 - `id`: An integer primary key generated sequentially (`tag_id` in foreign keys)
 - `name`: Name of the tag (required)
 - `shortcut`: A shortened tag name which can be used to find/apply it
+
+## Feed (Destination)
+
+> [!IMPORTANT]
+> Destination feeds are implemented in the [Postgres](https://www.postgresql.org/) database, but not yet through the frontend or [tRPC](app-structure#trpc) router.

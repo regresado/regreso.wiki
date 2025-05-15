@@ -27,7 +27,7 @@ A user is managed using [Lucia Auth](https://lucia-auth.com/) principles and is 
 Destinations must have one of the following types: `note`, `location` or `file` (coming soon). Destinations may have names and bodies (both optional), can be associated with [lists](#list-map), [tags](#tag), and [workspaces](#workspace-trunk), and have auto-generated `created_at` and `updated_at` timestamps. At the moment, destinations must be associated with a [user](#user), but planned collaboration features may involve this changing.
 
 > [!NOTE]
-> Destinations are also called pins in many Regreso URLs, due to its simplicity/shortness
+> Destinations are also called "pins" in many Regreso URLs, due to its simplicity/shortness. Additionally, many variables/iterators use the abbreviation "dest".
 
 ## List (Map)
 
@@ -37,16 +37,22 @@ Destinations must have one of the following types: `note`, `location` or `file` 
 - `description`: A description of the list
 - `emoji`: An emoji to represent the list
 
+> [!NOTE]
+> Lists are thematically called "maps" everywhere in the Regreso frontend/URLs. Additionally, many variables/iterators use the abbreviation "lst".
+
 ## Workspace (Trunk)
 
 > [!IMPORTANT]
-> Workspaces are implemented in the [Postgres](https://www.postgresql.org/) database, but not yet through the frontend or [tRPC](app-structure#trpc) router.
+> Workspaces are implemented in the [Postgres](https://www.postgresql.org/) database, but not yet through the frontend or [tRPC](app-structure#trpc) router. Follow the progress in [#111](https://github.com/joshpinto6/regreso/pull/111).
 
 Workspaces may be associated with a user and have the following properties:
 - `id`: An integer primary key generated sequentially (`workspace_id` in foreign keys)
 - `name`: Name of the list
 - `description`: A description of the list
 - `emoji`: An emoji to represent the list
+
+> [!NOTE]
+> Workspaces are thematically called "trunks" everywhere in Regreso's frontend but "boxes" in URLs. Additionally, many variables/iterators use the abbreviation "wkspc".
 
 ## Tag
 
@@ -61,7 +67,11 @@ Tags have the following properties which are optional unless specified otherwise
 - `name`: Name of the tag (required)
 - `shortcut`: A shortened tag name which can be used to find/apply it
 
+> [!NOTE]
+> Many variables/iterators use the abbreviation "tg" for tags.
+
 ## Feed (Destination)
 
 > [!IMPORTANT]
-> Destination feeds are implemented in the [Postgres](https://www.postgresql.org/) database, but not yet through the frontend or [tRPC](app-structure#trpc) router.
+> Destination feeds are implemented in the [Postgres](https://www.postgresql.org/) database, but not yet through the frontend or [tRPC](app-structure#trpc) router. Follow the progress in [#224](https://github.com/joshpinto6/regreso/pull/224).
+

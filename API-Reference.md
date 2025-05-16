@@ -2,7 +2,7 @@
 > This page is still incomplete and considered a stub.
 
 > [!TIP]
-> This page is quite long. Save some time using the 'Pages' table of content on the right!
+> This page is quite long. As a result, use the 'Pages' table of content on the right to navigate!
 
 The Regreso API is implemented using tRPC. All routers/procedures are accessible either through tRPC or the OpenAPI-compatible REST API (powered by trpc-to-openapi).
 
@@ -31,7 +31,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
 
 ### Session (`session`)
 
-- #### **Protected Query:** `session.hello`
+- #### `session.hello`: Protected Query
 
   A procedure intended for debugging or demonstration of API uptime/function as well as user login status.
   
@@ -49,7 +49,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/say-hello
   ```
 
-- **Protected Query:** `session.get`
+- #### `session.get`: Protected Query
 
   A procedure for retrieving information about the current session. Must be authenticated.
   
@@ -69,7 +69,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/session
   ```
 
-- **Public Mutation:** `session.create`
+- #### `session.create`: Public Mutation
 
   A procedure intended for logging into Regreso. Currently, OAuth accounts cannot be logged in-to with the API. Instead, use a user's session token to authenticate requests directly instead.
 
@@ -99,7 +99,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/session
   ```
 
-- **Protected Mutation:** `session.delete`
+- #### `session.delete`: Protected Mutation
 
   A procedure intended for signing out of a Regreso session associated with the authorization header
 
@@ -124,7 +124,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
 
 ### Destination (`destination`)
 
-- **Protected Mutation:** `destination.create`
+- #### `destination.create`: Protected Mutation
 
   A procedure intended for creating a new destination. Must be authenticated.
 
@@ -157,7 +157,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/destinations
   ```
 
-- **Protected Query:** `destination.getMany`
+- #### `destination.getMany`: Protected Query
 
   A procedure for retrieving multiple destinations based on a search query.
   
@@ -194,7 +194,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/destinations
   ```
 
-- **Protected Mutation:** `destination.update`
+- #### `destination.update`: Protected Mutation
 
   A procedure intended for updating a destination.
 
@@ -220,7 +220,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/destination/{id} # where id is a numerical destination id
   ```
 
-- **Protected Query:** `destination.get`
+- #### `destination.get`: Protected Query
 
   A procedure for retrieving information about a single destination.
   
@@ -251,7 +251,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/destination/{id} # where id is a numerical destination id
   ```
 
-- **Protected Mutation:** `destination.delete`
+- #### `destination.delete`: Protected Mutation
 
   A procedure intended for permanently deleting a Regreso destination.
 
@@ -274,31 +274,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/destination/{id} # where id is a numerical destination id
   ```
 
-
-- **Protected Mutation:** `destination.delete`
-
-  A procedure intended for permanently deleting a Regreso destination.
-
-  **Input Object Schema:**
-  ```typescript
-  {}
-  ```
-  
-  **Output Object Schema:**
-  ```typescript
-  { 
-    success: Boolean, // Whether the deletion was successful
-  }  
-  ```
-
-  **REST Specification:**
-
-  ```yaml
-  method: DELETE
-  path: /v1/destination/{id} # where id is a numerical destination id
-  ```
-
-- **Protected Mutation:** `destination.addToLists`
+- #### `destination.addToLists`: Protected Mutation
 
   A procedure intended for adding a destination to list(s)
 
@@ -323,7 +299,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/destination/{id}/add-lists # where id is a numerical destination id
   ```
 
-- **Protected Mutation:** `destination.removeFromLists`
+- #### `destination.removeFromLists`: Protected Mutation
 
   A procedure intended for removing a destination from list(s)
 

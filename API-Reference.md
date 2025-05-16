@@ -31,7 +31,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
 
 ### Session (`session`)
 
-- **Protected Query:** `session.hello`
+- #### **Protected Query:** `session.hello`
 
   A procedure intended for debugging or demonstration of API uptime/function as well as user login status.
   

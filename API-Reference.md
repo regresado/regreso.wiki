@@ -165,12 +165,12 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   ```typescript
   {
     type?: "location" | "note" | "file", // The type of destination to search
-    tags?: String[], // A list of tags' shortcuts or names
+    tags?: String[], // An array of tags' shortcuts or names
     sortBy?: "createAt" | "updatedAt" | "name", // What field to sort results by
     order?: "ASC" | "DESC", // Whether to sort in ascending or descending order
-    lists?: Number[], // A list of list IDs that contain results
-    searchString?: String // A text search of destinations by name/body
-    location?: String // A Regular Expression for searching URLs
+    lists?: Number[], // An array of list IDs that contain results
+    searchString?: String, // A text search of destinations by name/body
+    location?: String, // A Regular Expression for searching URLs
     limit?: Number, // The number of results to return (max: 30)
     offset?: Number, // Pagination offset
     archived?: Boolean | Null, // Whether to return (True: Archived, False: Unarchived, Null: Both)
@@ -180,8 +180,9 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
 
   **Output Object Schema:**
   ```typescript
+  import type Destination from "./models";
   {
-    items: Destination[], // A list of destinations
+    items: Destination[], // An array of destinations
     count: Number // The number of destinations returned
   }
   ```
@@ -193,6 +194,32 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/destinations
   ```
 
+- **Protected Mutation:** `destination.update`
+
+  A procedure intended for updating a destination.
+
+  **Input Object Schema:**
+  ```typescript
+  {
+    // Optional: Anything from destination.create in addition to:
+    archived?: Boolean // Whether the destination should be archived
+  }
+  ```
+  
+  **Output Object Schema:**
+  ```typescript
+  { 
+    success: Boolean, // Whether the update was successful
+  }  
+  ```
+
+  **REST Specification:**
+
+  ```yaml
+  method: PATCH
+  path: /v1/destination/{id} # where id is a numerical destination id
+  ```
+
 - **Protected Query:** `destination.get`
 
   A procedure for retrieving information about a single destination.
@@ -200,9 +227,20 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   **Output Object Schema:**
   ```typescript
   {
-    id: String, // The session id, or token
-    expiresAt: Date, // When this session will become invalid
-    user: User // The `User` object associated with the session
+    id: Number, // The destination's ID
+    userId: Number, // The creator's ID
+    createdAt: Date, // When the destination was made
+    updatedAt: Date | null, // When the destination was last updated
+    tags?: {
+      id: String, // The tag id
+      text: // The tag name/display text
+    }[], // An array of tags
+    type: "location" | "note" | "file", // The type of destination
+    name: String | null, // The destination's headline
+    location: String | null, // The destination's URL location
+    body: String | null, // The body content of the destination
+    workspace: Workspace, // An object for the destination's workspace,
+    archived: Boolean // Whether the destination is archived
   }
   ```
 
@@ -210,12 +248,12 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
 
   ```yaml
   method: GET
-  path: /v1/session
+  path: /v1/destination/{id} # where id is a numerical destination id
   ```
 
-- **Protected Mutation:** `session.delete`
+- **Protected Mutation:** `destination.delete`
 
-  A procedure intended for signing out of a Regreso session associated with the authorization header
+  A procedure intended for permanently deleting a Regreso destination.
 
   **Input Object Schema:**
   ```typescript
@@ -233,7 +271,81 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
 
   ```yaml
   method: DELETE
-  path: /v1/session
+  path: /v1/destination/{id} # where id is a numerical destination id
+  ```
+
+
+- **Protected Mutation:** `destination.delete`
+
+  A procedure intended for permanently deleting a Regreso destination.
+
+  **Input Object Schema:**
+  ```typescript
+  {}
+  ```
+  
+  **Output Object Schema:**
+  ```typescript
+  { 
+    success: Boolean, // Whether the deletion was successful
+  }  
+  ```
+
+  **REST Specification:**
+
+  ```yaml
+  method: DELETE
+  path: /v1/destination/{id} # where id is a numerical destination id
+  ```
+
+- **Protected Mutation:** `destination.addToLists`
+
+  A procedure intended for adding a destination to list(s)
+
+  **Input Object Schema:**
+  ```typescript
+  {
+    lists: Number[], // An array of list IDs
+  }
+  ```
+  
+  **Output Object Schema:**
+  ```typescript
+  { 
+    success: Boolean, // Whether the list addition was successful
+  }  
+  ```
+
+  **REST Specification:**
+
+  ```yaml
+  method: POST
+  path: /v1/destination/{id}/add-lists # where id is a numerical destination id
+  ```
+
+- **Protected Mutation:** `destination.removeFromLists`
+
+  A procedure intended for removing a destination from list(s)
+
+  **Input Object Schema:**
+  ```typescript
+  {
+    lists: Number[], // An array of list IDs
+  }
+  ```
+  
+  **Output Object Schema:**
+  ```typescript
+  { 
+    success: Boolean, // Whether the list removal was successful
+  }  
+  ```
+
+  **REST Specification:**
+
+  ```yaml
+  method: POST
+  path: /v1/destination/{id}/remove-lists # where id is a numerical destination id
   ```
 
 ### List (`list`)

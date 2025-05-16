@@ -19,9 +19,9 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
 - Input schemas should be provided through POST/PATCH request bodies
 - Unless specified otherwise, `update` procedures use `PATCH` requests, `create`, POST, `get{one or many}`, GET, and `delete`, DELETE 
 
-## Procedures
+## Routers
 
-### User
+### User (`user`)
 
 > [!IMPORTANT]
 > This router is not implemented in db, server, or frontend. Follow progress in [#111](https://github.com/joshpinto6/regreso/pulls/111)
@@ -121,13 +121,13 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
 
 ### Destination (`destination`)
 
-### List
+### List (`list`)
 
-### Tag
+### Tag (`tag`)
 
-### Workspace
+### Workspace (`workspace`)
 
-### Team
+### Team  (`team`)
 
 > [!IMPORTANT]
 > This router is not implemented in db, server, or frontend.

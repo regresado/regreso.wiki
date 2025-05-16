@@ -66,7 +66,7 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   path: /v1/session
   ```
 
-- **Protected Mutation:** `session.create`
+- **Public Mutation:** `session.create`
 
   A procedure intended for logging into Regreso. Currently, OAuth accounts cannot be logged in-to with the API. Instead, use a user's session token to authenticate requests directly instead.
 
@@ -120,6 +120,118 @@ The Regreso REST API may possess procedure versions to ensure compatibility with
   ```
 
 ### Destination (`destination`)
+
+- **Protected Mutation:** `destination.create`
+
+  A procedure intended for creating a new destination. Must be authenticated.
+
+  **Input Object Schema:**
+  ```typescript
+  {
+    type: "location" | "note" | "file", // The type of destination to be created
+    location: String | null, // The location URL for location-type destinations
+    name: String, // The destination headline (max length: 100 chars)
+    body: String | null, // The destination body content (max length: 1000 chars)
+    tags: {
+      id: String, // The tag id
+      text: // The tag name/display text
+    }[], // A list of tags
+    workspaceId?: Number // The destination's workspace's ID
+  }
+  ```
+  
+  **Output Object Schema:**
+  ```typescript
+  { 
+    success: Boolean, // Whether the creation was successful
+  }  
+  ```
+
+  **REST Specification:**
+
+  ```yaml
+  method: POST
+  path: /v1/destinations
+  ```
+
+- **Protected Query:** `destination.getMany`
+
+  A procedure for retrieving multiple destinations based on a search query.
+  
+  **Input Object Schema:**
+  ```typescript
+  {
+    type?: "location" | "note" | "file", // The type of destination to search
+    tags?: String[], // A list of tags' shortcuts or names
+    sortBy?: "createAt" | "updatedAt" | "name", // What field to sort results by
+    order?: "ASC" | "DESC", // Whether to sort in ascending or descending order
+    lists?: Number[], // A list of list IDs that contain results
+    searchString?: String // A text search of destinations by name/body
+    location?: String // A Regular Expression for searching URLs
+    limit?: Number, // The number of results to return (max: 30)
+    offset?: Number, // Pagination offset
+    archived?: Boolean | Null, // Whether to return (True: Archived, False: Unarchived, Null: Both)
+    workspaceId?: Number // The destination's workspace's ID
+  }
+  ```
+
+  **Output Object Schema:**
+  ```typescript
+  {
+    items: Destination[], // A list of destinations
+    count: Number // The number of destinations returned
+  }
+  ```
+
+  **REST Specification:**
+
+  ```yaml
+  method: GET
+  path: /v1/destinations
+  ```
+
+- **Protected Query:** `destination.get`
+
+  A procedure for retrieving information about a single destination.
+  
+  **Output Object Schema:**
+  ```typescript
+  {
+    id: String, // The session id, or token
+    expiresAt: Date, // When this session will become invalid
+    user: User // The `User` object associated with the session
+  }
+  ```
+
+  **REST Specification:**
+
+  ```yaml
+  method: GET
+  path: /v1/session
+  ```
+
+- **Protected Mutation:** `session.delete`
+
+  A procedure intended for signing out of a Regreso session associated with the authorization header
+
+  **Input Object Schema:**
+  ```typescript
+  {}
+  ```
+  
+  **Output Object Schema:**
+  ```typescript
+  { 
+    success: Boolean, // Whether the deletion was successful
+  }  
+  ```
+
+  **REST Specification:**
+
+  ```yaml
+  method: DELETE
+  path: /v1/session
+  ```
 
 ### List (`list`)
 

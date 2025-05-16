@@ -2,7 +2,7 @@
 > This page is still incomplete and considered a stub.
 
 > [!TIP]
-> This page is quite long and only getting longer. Save youself some time by using the 'Pages' table of content panel on the right.
+> This page is quite long. Save some time using the 'Pages' table of content on the right!
 
 The Regreso API is implemented using tRPC. All routers/procedures are accessible either through tRPC or the OpenAPI-compatible REST API (powered by trpc-to-openapi).
 

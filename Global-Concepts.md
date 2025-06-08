@@ -3,6 +3,8 @@
 
 This page is dedicated to documenting the various concepts which are used by Regreso. All concepts are stored in Postgres.
 
+# Entities
+
 ## User
 
 A user is managed using [Lucia Auth](https://lucia-auth.com/) principles and is stored in the [Postgres](https://www.postgresql.org/) `regreso_user` table. Additionally, users have mandatory properties such as `username`, `display_name`, `avatar_url` (in ([UploadThing](https://uploadthing.com/)), and `bio`. The following authentication properties are optional _unless specified otherwise_.
@@ -75,3 +77,12 @@ Tags have the following properties which are optional unless specified otherwise
 > [!IMPORTANT]
 > Destination feeds are implemented in the [Postgres](https://www.postgresql.org/) database, but not yet through the frontend or [tRPC](app-structure#trpc) router. Follow the progress in [#224](https://github.com/joshpinto6/regreso/pull/224).
 
+# States
+
+## Archival (Burial)
+
+And subsequently, excavation (unarchival)
+
+## Deletion (Burning, Destruction)
+
+Permanently deleted
